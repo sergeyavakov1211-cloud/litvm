@@ -1,0 +1,2 @@
+# Optional reserve proxy pool for database mode.
+# Put one proxy per line, same format as data/proxies.txt.

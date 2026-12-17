@@ -1,0 +1,12 @@
+curl_cffi==0.7.4
+aiohttp[speedups]==3.10.10
+aiohttp-socks==0.10.1
+cryptography==43.0.3
+python-dotenv==1.0.1
+fake-useragent==1.5.1
+eth-account==0.13.4
+loguru==0.7.2
+certifi>=2024.8.30
+patchright>=1.49.0
+playwright>=1.49.0
+argon2-cffi>=23.1.0

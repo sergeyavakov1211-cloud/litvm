@@ -1,0 +1,2 @@
+# Optional proxy pool for wallets.txt mode.
+# Put one proxy per line, same format as data/proxies.txt.

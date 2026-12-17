@@ -1,0 +1,8 @@
+# Optional mode for menu item 4: wallets without writing progress to SQLite.
+# Format is the same as accounts.txt:
+# <private_key>
+# <private_key>;<proxy_url>
+#
+# Examples:
+# 0xYOUR_PRIVATE_KEY_HERE
+# 0xYOUR_PRIVATE_KEY_HERE;http://user:pass@127.0.0.1:8080

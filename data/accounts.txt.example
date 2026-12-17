@@ -1,0 +1,7 @@
+# Put one EVM private key per line.
+# Optional inline proxy format:
+# <private_key>;<proxy_url>
+#
+# Examples:
+# 0xYOUR_PRIVATE_KEY_HERE
+# 0xYOUR_PRIVATE_KEY_HERE;socks5://user:pass@127.0.0.1:1080

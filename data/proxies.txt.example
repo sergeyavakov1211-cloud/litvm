@@ -1,0 +1,6 @@
+# Put one proxy per line. Leave empty if you do not use proxies.
+#
+# Examples:
+# http://user:pass@127.0.0.1:8080
+# socks5://user:pass@127.0.0.1:1080
+# 127.0.0.1:8080:user:pass
